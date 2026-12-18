@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="a47-title a47-desc">
+<title id="a47-title">ARCADE47</title><desc id="a47-desc">Verfremdete AK-47 aus abgenutztem Metall. An der Unterseite sitzt ein Diskettenschlitz, in den eine rote Diskette eingeschoben wird.</desc>
+<defs>
+ <linearGradient id="a47-metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eee7d5"/><stop offset=".34" stop-color="#c9c2ae"/><stop offset=".55" stop-color="#9b9888"/><stop offset=".62" stop-color="#d0c9b6"/><stop offset="1" stop-color="#777969"/></linearGradient>
+ <linearGradient id="a47-stock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c0b49a"/><stop offset="1" stop-color="#777460"/></linearGradient>
+ <linearGradient id="a47-shutter" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6d7068"/><stop offset=".45" stop-color="#e4dfce"/><stop offset=".56" stop-color="#8e9287"/><stop offset="1" stop-color="#c9c6b6"/></linearGradient>
+ <mask id="a47-wear"><rect width="720" height="370" fill="white"/><path d="M32 127l112-5m68 21l36-3m102 9l46-3m-109 27l22-2m148-13l53-4m-262-40l15-2" stroke="black" stroke-width="2"/><path d="M70 147l18-3m101 17l22-3m224-44l39 2m-112 14l18-2m-115 65l8-2" stroke="black" stroke-width="1"/></mask>
+</defs>
+<g transform="translate(0 9)">
+ <g stroke="#191c17" stroke-linejoin="round" stroke-width="2.5" mask="url(#a47-wear)">
+  <path d="M36 100l134 25 39-4 3 46-47-3-39 43-23-1 16-50-83-7z" fill="url(#a47-stock)"/>
+  <path d="M41 106l124 26 35-4m-79 29l-11 40" fill="none" stroke="#e3d8be" stroke-width="2"/>
+  <path d="M191 118l76-14h122l32 14 111 9v32l-112 6-31 24-56-3-21-19h-91l-27-15z" fill="url(#a47-metal)"/>
+  <path d="M249 164l37 3-8 53-30 9-14-16z" fill="#747661"/>
+  <path d="M295 163h56v19h-48l-8 24-17-3 4-28z" fill="#b0aa95"/>
+  <path d="M519 134h115v13H519zm94-35h12v38h-12zm-57 10h10v28h-10zM635 128h31v25h-31zM360 84h27v27h-12V96h-15z" fill="url(#a47-metal)"/>
+  <path d="M428 111h91v18h-91z" fill="#9c9279"/>
+ </g>
+ <path d="M204 122l66-10h110m-158 49h86m100-38l103 9m13 8h108" stroke="#f0e5cd" stroke-width="1.5" fill="none" opacity=".8"/>
+ <path d="M211 130h84v23h-79z" fill="#30372c" stroke="#d2c9b3" stroke-width="1"/>
+ <path d="M220 135h63m-62 5h40m-40 6h53" stroke="#9b9e84" stroke-width="1"/>
+ <path d="M312 124h66v10h-66z" fill="#505645"/><path d="M314 125h60" stroke="#e3d8c0"/>
+ <path d="M428 136l78 4m-75 7l71 3" stroke="#282d24" stroke-width="4"/>
+ <path d="M441 115v10m14-9v10m14-8v9m14-8v9m14-8v9" stroke="#4b4c3e" stroke-width="3"/>
+ <path d="M243 180l30 7m-32 0l30 7m-28 0l27 7m-24 0l22 6m-19 0l17 5" stroke="#343d2e" stroke-width="2"/>
+ <g fill="#22271e" stroke="#eee2c7" stroke-width=".8"><circle cx="202" cy="141" r="3"/><circle cx="305" cy="150" r="3.5"/><circle cx="397" cy="145" r="3"/></g>
+ <g stroke="#dad3bd" stroke-width="1"><path d="M200 141h4m103 7l-4 4m92-7h4"/></g>
+ <path d="M321 168h123l18 12v26H318v-29z" fill="#575d4c" stroke="#151a14" stroke-width="3"/>
+ <path d="M321 172h121l13 9H321z" fill="#b2ad95"/>
+ <path d="M329 181h119v16H329z" fill="#070b07" stroke="#c1bba4" stroke-width="1.5"/>
+ <path d="M333 184h111" stroke="#343e2e" stroke-width="3"/>
+ <g class="logo-diskette">
+  <path d="M338 186h87l17 16v111H338z" fill="#6a251f" stroke="#151a14" stroke-width="3"/>
+  <path d="M338 186h84l16 16v108H338z" fill="#b6382b"/>
+  <path d="M343 191h76l13 13v98H343z" fill="none" stroke="#df7051" stroke-width="1"/>
+  <path d="M350 186h58v43h-58z" fill="url(#a47-shutter)"/><path d="M385 194h14v27h-14z" fill="#252d22"/>
+  <path d="M353 190v34m5-34v34m4-34v34m4-34v34" stroke="#e6e0ce" stroke-width=".6" opacity=".4"/>
+  <path d="M350 239h77v58h-77z" fill="#d9cfb2"/>
+  <path d="M353 243h71m-71 13h71m-71 13h71m-71 13h71" stroke="#b6a98a" stroke-width=".6" opacity=".6"/>
+  <text x="356" y="283" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="41" fill="#1d2219">47</text>
+  <path d="M343 306h11m69 0h10" stroke="#20261b" stroke-width="5"/><path d="M422 203h8v9h-8z" fill="#272e20"/>
+ </g>
+ <g class="slot-lip"><path d="M319 193h142v14H319z" fill="#414a38" stroke="#1a2118" stroke-width="2"/><path d="M323 193h133" stroke="#d3ccb3" stroke-width="1.5"/><path d="M327 202h125" stroke="#121a11" stroke-width="2"/>
+ <g fill="#181f15" stroke="#b0b297" stroke-width=".7"><circle cx="325" cy="199" r="2"/><circle cx="454" cy="199" r="2"/></g></g>
+ <rect class="drive-led" x="446" y="172" width="9" height="3" rx="1" fill="#714532"/>
+ <path d="M317 217h9m-9 5h9m-9 5h9" stroke="#656e55" stroke-width="1"/>
+</g>
+<text x="205" y="291" text-anchor="end" fill="#e7e2d4" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing="4">ARCADE</text>
+<text x="205" y="316" text-anchor="end" fill="#8c9381" font-family="monospace" font-size="8" letter-spacing="1.6">UNDERGROUND GAME STUDIO</text>
+<path d="M225 280h78" stroke="#bc382b" stroke-width="2"/>
+</svg>

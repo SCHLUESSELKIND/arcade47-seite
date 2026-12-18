@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arcade47.de/sitemap.xml

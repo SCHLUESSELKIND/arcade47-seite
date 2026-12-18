@@ -1,0 +1,25 @@
+{
+  "id": "/arcade/",
+  "name": "WUTBÜRGAZ",
+  "short_name": "WUTBÜRGAZ",
+  "lang": "de",
+  "start_url": "/arcade/",
+  "scope": "/arcade/",
+  "display": "standalone",
+  "background_color": "#11110f",
+  "theme_color": "#11110f",
+  "icons": [
+    {
+      "src": "./brand/wutbuergaz-diskette-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./brand/wutbuergaz-diskette-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

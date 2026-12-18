@@ -1,0 +1,8 @@
+export const GAMES = {
+    wutbuergaz: { name: 'WUTBÜRGAZ', description: 'Zehn schräge Kämpfer, zehn Treffpunkte. Einzelmatch oder Tournament. Klassische Arcade-Kloppe, direkt im Browser.', available: true, preload: true, age: 18, images: ['/arcade/previews/wutbuergaz-auswahl.png', '/arcade/previews/wutbuergaz-kampf.png'], captions: ['Kämpfer und Treffpunkt wählen', 'WUTBÜRGAZ im Kampf'], clip: '/arcade/clips/wutbuergaz-30s-v1.mp4', poster: '/arcade/previews/wutbuergaz-kampf.png' },
+    klbn8: { name: 'KLBN8', description: 'Finde einen leeren Ort, bau ihn zum Club, führ ihn durch die Nacht.', available: false, preload: false, age: 18, images: ['/arcade/previews/klbn8-zwei-nacht.png', '/arcade/previews/klbn8-zwei-station.png'], captions: ['Klubnacht um 02:00', 'DJ-Station'], clip: '/arcade/clips/klbn8-zwei-werbeclip.mp4', poster: '/arcade/previews/klbn8-zwei-poster.png' },
+    satisfaktion: { name: 'SATISFAKTION', description: 'Fünf Kreise. Zehn Paukanten. Kein Schritt zurück. Mensur als Browserduell mit Haltung, Timing und einer offenen Rechnung.', available: false, preload: false, age: null, images: ['/arcade/previews/satisfaktion-auswahl.png', '/arcade/previews/satisfaktion-kampf.png'], captions: ['Figurenauswahl · Entwicklungsstand', 'Kampf · Entwicklungsstand'], clip: '/arcade/clips/satisfaktion-teaser-v11.mp4', poster: '/arcade/previews/satisfaktion-teaser-v11-poster.png' }
+};
+export const APPSTORE_PREIS = { klbn8: '1,99 €' };
+export const APPSTORE = { satisfaktion: 'https://apps.apple.com/de/app/satisfaktion/id6844321483', klbn8: 'https://apps.apple.com/de/app/klbn8/id6843377242' };
+export function isGameId(value) { return typeof value === 'string' && Object.hasOwn(GAMES, value); }

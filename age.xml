@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Selbsteinstufung ab 18, technisches Label nach age-label.com, kein USK-/FSK-Kennzeichen. -->
+<age-declaration>
+  <ageblock-basic>
+    <age-issuer>AntiSoberSoberClub</age-issuer>
+    <last-change>2026-11-07</last-change>
+    <label-version>2.0</label-version>
+    <revisit-after>1days</revisit-after>
+  </ageblock-basic>
+  <ageblock-country>
+    <country class="age.xml"><country-code>all</country-code></country>
+    <country-default>age.xml</country-default>
+  </ageblock-country>
+  <ageblock-labeltype>
+    <httpheader>false</httpheader>
+    <htmlmeta>false</htmlmeta>
+    <phraselabel>false</phraselabel>
+    <agesubmit>false</agesubmit>
+    <label-z>false</label-z>
+    <xmlfile>true</xmlfile>
+    <default-age>18</default-age>
+  </ageblock-labeltype>
+  <ageblock-labeltype-definition>
+    <labeltype-xmlfile>
+      <label class="website"><scope>*.arcade47.de/*</scope><age>18</age></label>
+    </labeltype-xmlfile>
+  </ageblock-labeltype-definition>
+</age-declaration>
